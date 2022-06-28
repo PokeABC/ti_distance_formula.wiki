@@ -1,0 +1,1 @@
+This program is to be used on Texas Instrument graphing calculators. This program was programmed in TI-BASIC and can be used to compute one-dimension, two-dimensional, or three-dimensional distances between two points.
