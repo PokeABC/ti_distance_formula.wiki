@@ -1,1 +1,1 @@
-Welcome to the ti_distance_formula wiki! This repository was created by PokeABC.
+Welcome to the ti_distance_formula wiki! This repository was created by PokeABC and the code is available under the MIT liscense.
